@@ -163,7 +163,11 @@
         filterBtns.forEach((btn) => {
             btn.addEventListener('click', () => {
                 const filter = btn.dataset.filter;
-                filterBtns.forEach((b) => b.classList.toggle('active', b === btn));
+                filterBtns.forEach((b) => {
+                    const isActive = b === btn;
+                    b.classList.toggle('active', isActive);
+                    b.setAttribute('aria-pressed', String(isActive));
+                });
 
                 cards.forEach((card) => {
                     const match = filter === 'all' || card.dataset.category === filter;
