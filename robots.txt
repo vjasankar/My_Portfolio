@@ -3,4 +3,4 @@ Allow: /
 Disallow: /scripts/
 Disallow: /seo.config.json
 
-Sitemap: https://your-site-domain/sitemap.xml
+Sitemap: https://vijayasankar.vercel.app/sitemap.xml

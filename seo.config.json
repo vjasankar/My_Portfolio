@@ -1,6 +1,6 @@
 {
   "_comment": "Single source of truth for your live production domain and Google Search Console verification. Update siteUrl after deploying to Vercel (and again when you attach a custom domain), then run: node scripts/update-domain.mjs",
-  "currentDomain": "https://your-site-domain",
-  "siteUrl": "https://your-site-domain",
+  "currentDomain": "https://vijayasankar.vercel.app",
+  "siteUrl": "https://vijayasankar.vercel.app",
   "googleSiteVerification": ""
 }
